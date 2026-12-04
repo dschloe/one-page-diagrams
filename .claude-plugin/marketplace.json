@@ -10,7 +10,7 @@
   "plugins": [
     {
       "name": "one-page-diagrams",
-      "source": "./",
+      "source": "./lite",
       "description": "인포그래픽, 순서도, draw.io, 엑스칼리드로, 구조도를 무료 파일과 PNG로 만든다.",
       "category": "productivity"
     }
